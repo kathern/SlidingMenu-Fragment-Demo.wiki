@@ -1,1 +1,1 @@
-![](SlidingMenu-Fragment-Demo/demo.gif)
+[](SlidingMenu-Fragment-Demo/demo.gif)
